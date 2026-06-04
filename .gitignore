@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# DeepFace downloads model weights here
+.deepface/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
